@@ -6,11 +6,13 @@
       android:name=".MainApplication"
       android:label="@string/app_name"
       android:icon="@mipmap/ic_launcher"
-      android:roundIcon="@mipmap/ic_launcher_round"
       android:allowBackup="false"
       android:theme="@style/AppTheme"
       android:usesCleartextTraffic="${usesCleartextTraffic}"
       android:supportsRtl="true">
+      <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyCt8jw_uRbRfr9_8CBRdauiHY8rWCjV6WU"/>
       <activity
         android:name=".MainActivity"
         android:label="@string/app_name"

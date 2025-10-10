@@ -1,0 +1,30 @@
+export default {
+  primary: '#DA4726',        
+  secondary: '#9A9A9A',     
+  white: '#fff',            
+  black: '#000',             
+  shadowBlack: 'black',     
+  borderGray: 'rgba(199, 199, 199, 1)',  
+  overlayBlack: 'rgba(0,0,0,0.4)',      
+  backgroundLight: 'rgba(244, 244, 244, 1)', 
+  textDarkGray: '#333',   
+  lightGray: '#f2f2f2',     
+  textMediumGray: '#444',  
+  textGray: '#555',          
+  dividerGray: '#ddd',     
+  optionTextColor: 'rgba(50, 46, 40, 1)', 
+  lighterGray: '#eee',      
+  darkText: '#222',          
+  handleGray: '#ccc', 
+  shadowColor: 'rgba(0, 0, 0, 0.4)',
+ color: '#b4b3b3ff',
+ bg:'rgba(255,255,255,0.55)',
+ cl:"rgba(219, 219, 219, 0.35)",
+ bgr:"rgba(191, 191, 191, 1)",
+ tintColo: '#322E28',
+ colo: '#525758',
+ colr: '#333',
+ cl:'#aba9a9ff'
+
+
+};

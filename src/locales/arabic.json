@@ -1,0 +1,214 @@
+{
+  "choose_your": "اختر لغتك",
+  "preferred_language": "المفضلة",
+  "please_select_language": "يرجى اختيار لغتك",
+  "english": "الإنجليزية",
+  "arabic": "العربية",
+  "search_placeholder": "ابحث عن مدينتك المفضلة...",
+  "view_all": "عرض الكل",
+  "become_host": "كن مضيفًا",
+  "learn_more": "اعرف المزيد",
+
+  "where_stay_title": "حيث كل إقامة تبدو وكأنها",
+  "where_stay_bigtext": "إجازة!",
+  "where_stay_para": "عروض اللحظة الأخيرة على بيوت العطلات",
+
+  "topcities_riyadh": "الرياض",
+  "topcities_jeddah": "جدة",
+  "properties_count_riyadh": "30,500 عقار",
+  "properties_count_jeddah": "15,500 عقار",
+
+  "filters_applied": "تم تطبيق الفلاتر في TopCities!",
+  "skip": "تخطي",
+  "welcome_back": "مرحبًا بعودتك!",
+  "login_to_continue": "تسجيل الدخول للمتابعة",
+  "enter_number": "أدخل الرقم",
+  "error_min_digits": "يرجى إدخال 10 أرقام على الأقل",
+  "login": "تسجيل الدخول",
+  "or": "أو",
+  "continue_with_google": "المتابعة مع جوجل",
+  "continue_with_facebook": "المتابعة مع فيسبوك",
+  "dont_have_account": "ليس لديك حساب؟ ",
+  "signup": "إنشاء حساب",
+
+  "title": "حيث يشعر كل إقامة وكأنها",
+  "bigText": "عطلة!",
+  "para": "عروض اللحظة الأخيرة على منازل العطلات",
+  "topCities": "أفضل المدن",
+  "homesCount": "أكثر من 30 ألف منزل في 180 مدينة سعودية",
+  "viewAll": "عرض الكل",
+  "becomeHost": "كن مضيفًا",
+  "learnMore": "اعرف المزيد",
+  "whereto": "إلى أين؟",
+   "more": "المزيد",
+  "inbox": "الوارد",
+  "trips": "الرحلات",
+  "saved": "المحفوظات",
+  "explore": "استكشاف",
+   "map": "خريطة",
+  "filters": "الفلاتر",
+  "categories": {
+    "parks": "الحدائق",
+    "historical": "تاريخي",
+    "farms": "مزارع",
+    "trending": "رائج",
+    "pools": "مسابح"
+   
+  },
+
+
+    "riyadh": {
+      "title": "الرياض",
+      "subtitle": "30,500 عقار"
+    },
+    "jeddah": {
+      "title": "جدة",
+      "subtitle": "15,500 عقار"
+    },
+    "carousel": {
+    "heading": "العقارات الرائجة",
+    "subheading": "50,000 عقار في أكثر من 150 مدينة",
+    "viewAll": "عرض الكل"
+  },
+  "cards": {
+    "1": {
+      "title": "مدينة الملك عبد الله الاقتصادية",
+      "subtitle": "درة العروس - شاليه المرح على الشاطئ",
+      "discount": "خصم 50%",
+      "rating": "4.8 (5.0)",
+       "earn_extra_income": "اكسب دخلاً إضافيًا وافتح فرصًا جديدة من خلال مشاركة مساحتك.",
+      "footer": {
+        "oldPrice": "3000",
+        "newPrice": "2500 ريال/ليلة"
+      }
+    },
+    "2": {
+      "title": "فيلا فاخرة",
+      "subtitle": "جنة على الشاطئ",
+      "discount": "خصم 30%",
+      "rating": "4.5 (5.0)",
+      "footer": {
+        "oldPrice": "2000",
+        "newPrice": "2300 ريال/ليلة"
+      }
+    },
+    "3": {
+      "title": "فيلا رادها",
+      "subtitle": "أشوك بارادايس",
+      "discount": "خصم 30%",
+      "rating": "4.9 (5.0)",
+      "footer": {
+        "oldPrice": "2800",
+        "newPrice": "3000 ريال/ليلة"
+      }
+    }
+  },
+   "Filters": {
+    "title": "الفلاتر",
+    "typeOfPlace": "نوع المكان",
+    "typeOfPlaceSubtitle": "ابحث عن غرف أو منازل كاملة أو أي نوع من الأماكن",
+    "anyType": "أي نوع",
+    "room": "غرفة",
+    "entireHome": "منزل كامل",
+
+    "priceRange": "نطاق السعر",
+    "priceSubtitle": "الأسعار الليلية قبل الرسوم والضرائب",
+    "minimum": "الحد الأدنى:",
+    "maximum": "الحد الأقصى:",
+
+    "roomsAndBeds": "الغرف والأسرة",
+    "bedrooms": "غرف النوم",
+    "beds": "الأسرة",
+    "bathrooms": "الحمامات",
+
+    "amenities": "وسائل الراحة",
+    "showMore": "عرض المزيد",
+    "showLess": "عرض أقل",
+
+    "bookingOptions": "خيارات الحجز",
+    "instantBook": "الحجز الفوري",
+    "instantBookDesc": "احجز دون انتظار رد المضيف",
+    "selfCheckIn": "تسجيل الوصول الذاتي",
+    "selfCheckInDesc": "سهولة الوصول إلى العقار بمجرد وصولك",
+
+    "propertyType": "نوع العقار",
+    "house": "منزل",
+    "flat": "شقة",
+    "guestHouse": "دار ضيافة",
+    "hotel": "فندق",
+    "reset": "إعادة تعيين",
+  "continue": "متابعة",
+
+    "clearAll": "مسح الكل",
+    "showPlaces": "عرض 1000+ مكان"
+  },
+  "amenitiesTitle": "المرافق",
+  "amenities": {
+    "wifi": "واي فاي",
+    "kitchen": "مطبخ",
+    "washing_machine": "غسالة",
+    "parking": "موقف سيارات",
+    "tv": "تلفاز",
+    "air_conditioning": "تكييف هواء",
+    "iron": "مكواة",
+    "hair_dryer": "مجفف شعر"
+  },
+  "choose_or_search_destination": "اختر أو ابحث عن وجهتك",
+  "search_for_destination": "ابحث عن وجهتك",
+    "recent_search": "البحث الأخير",
+    "all_destinations": "جميع الوجهات",
+
+  "destinations": {
+    "riyadh": "الرياض - شقق وفيلات",
+    "jeddah": "جدة - شقق وفيلات",
+    "alula": "العلا",
+    "alhafuf_alahsa": "الهفوف والأحساء",
+    "al_khobar": "الخبر",
+    "dammam": "الدمام"
+  },
+    "recent_subtitle": "{{day}} {{date}} ({{nights}} ليلة)",
+      "choose_property_type": "اختر نوع العقار",
+  "riyadh_villas_apartments": "الرياض · فيلات وشقق",
+  "property_types": {
+    "all": "الكل",
+    "villas_apartments": "فيلات وشقق",
+    "chalets_resorts": "شاليهات ومنتجعات",
+    "farms": "مزارع",
+    "camps": "مخيمات"
+  },
+  "form": {
+    "fullName": "الاسم الكامل",
+    "enter_name": "أدخل اسمك",
+    
+    "email": "البريد الإلكتروني",
+    "enter_email": "أدخل بريدك الإلكتروني",
+    
+    "phone_number": "رقم الهاتف",
+    "enter_phone": "رقم الجوال",
+    
+    "country": "البلد",
+    "select_country": "اختر بلدك",
+    
+    "password": "كلمة المرور",
+    "enter_password": "أدخل كلمة المرور",
+    
+    "confirm_password": "تأكيد كلمة المرور",
+    "enter_confirm_password": "أعد إدخال كلمة المرور"
+  },
+   "Signup": "إنشاء حساب",
+    "create_account": "قم بإنشاء حساب",
+    "get_started": "لنبدأ الآن",
+     "otp": {
+    "title": "التحقق من رمز OTP",
+    "message": "تم إرسال رمز التحقق إلى",
+    "resend_info_1": "إذا لم تستلم رمز التحقق بعد،",
+    "resend_info_2": "اضغط على الزر أدناه لإعادة إرسال الرمز:",
+    "resend_btn": "إعادة إرسال الرمز",
+    "continue_btn": "متابعة",
+    "resend_available": "يمكنك إعادة إرسال الرمز الآن"
+  },
+  "All": "جميع حقول رمز التحقق مطلوبة"
+
+
+  }
+

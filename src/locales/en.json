@@ -1,0 +1,214 @@
+{
+  "choose_your": "Choose your",
+  "preferred_language": "preferred language",
+  "please_select_language": "Please select your language",
+  "english": "English",
+  "arabic": "Arabic",
+  "search_placeholder": "Search your dream city...",
+  "view_all": "View all",
+  "become_host": "Become a host",
+  "learn_more": "Learn more",
+
+  "where_stay_title": "Where every stay feels like a",
+  "where_stay_bigtext": "getaway!",
+  "where_stay_para": "Last minute offers on holiday homes",
+
+  "topcities_riyadh": "Riyadh",
+  "topcities_jeddah": "Jeddah",
+  "properties_count_riyadh": "30,500 Properties",
+  "properties_count_jeddah": "15,500 Properties",
+
+  "filters_applied": "Filters applied in TopCities!",
+  "skip": "Skip",
+  "welcome_back": "Welcome back!",
+  "login_to_continue": "login to continue",
+  "enter_number": "Enter Number",
+  "error_min_digits": "Please enter at least 10 digits",
+  "login": "Login",
+  "or": "or",
+  "continue_with_google": "Continue with Google",
+  "continue_with_facebook": "Continue with Facebook",
+  "dont_have_account": "Don’t have an account? ",
+  "signup": "Signup",
+   "title": "Where every stay feels like a",
+    "bigText": "getaway!",
+    "para": "Last minute offers on holiday homes",
+    "topCities": "Top Cities",
+  "homesCount": "More than 30K homes across 180 Saudi cities",
+  "viewAll": "View all",
+  "becomeHost": "Become a host",
+  "learnMore": "Learn more",
+  "whereto": "Where to?",
+   "earn_extra_income": "Earn extra income and unlock new opportunities by sharing your space.",
+    "more": "More",
+  "inbox": "Inbox",
+  "trips": "Trips",
+  "saved": "Saved",
+  "explore": "Explore",
+  "categories": {
+    "parks": "Parks",
+    "historical": "Historical",
+    "farms": "Farms",
+    "trending": "Trending",
+    "pools": "Pools"
+  },
+    "map":"Map",
+    "filters": "Filters",
+   "riyadh": {
+      "title": "Riyadh",
+      "subtitle": "30,500 Properties"
+    },
+    "jeddah": {
+      "title": "Jeddah",
+      "subtitle": "15,500 Properties"
+    },
+    "carousel": {
+    "heading": "Trending Properties",
+    "subheading": "50,000 properties in more than 150 cities",
+    "viewAll": "View all"
+  },
+  "cards": {
+    "1": {
+      "title": "King Abdullah Economic City",
+      "subtitle": "Durrat Al Arous - Fun Beach Chalet",
+      "discount": "50% Discount",
+      "rating": "4.8 (5.0)",
+      "footer": {
+        "oldPrice": "3000",
+        "newPrice": "2500 SAR"
+      }
+    },
+    "2": {
+      "title": "Luxury Villa",
+      "subtitle": "Beachfront Paradise",
+      "discount": "30% Discount",
+      "rating": "4.5 (5.0)",
+      "footer": {
+        "oldPrice": "2000",
+        "newPrice": "2300 SAR"
+      }
+    },
+    "3": {
+      "title": "Radha Villa",
+      "subtitle": "Ashok Paradise",
+      "discount": "30% Discount",
+      "rating": "4.9 (5.0)",
+      "footer": {
+        "oldPrice": "2800",
+        "newPrice": "3000 SAR"
+      }
+    }
+  },
+  "Filters": {
+    "title": "Filters",
+    "typeOfPlace": "Type of place",
+    "typeOfPlaceSubtitle": "Search rooms, entire homes any type of place",
+    "anyType": "Any type",
+    "room": "Room",
+    "entireHome": "Entire home",
+
+    "priceRange": "Price range",
+    "priceSubtitle": "Nightly prices before fees and taxes",
+    "minimum": "Minimum:",
+    "maximum": "Maximum:",
+
+    "roomsAndBeds": "Rooms and beds",
+    "bedrooms": "Bedrooms",
+    "beds": "Beds",
+    "bathrooms": "Bathrooms",
+
+    "amenities": "Amenities",
+    "showMore": "Show more",
+    "showLess": "Show less",
+
+    "bookingOptions": "Booking options",
+    "instantBook": "Instant Book",
+    "instantBookDesc": "Book without waiting for the host to respond",
+    "selfCheckIn": "Self check-in",
+    "selfCheckInDesc": "Easy access to the property once you arrive",
+
+    "propertyType": "Property type",
+    "house": "House",
+    "flat": "Flat",
+    "guestHouse": "Guest house",
+    "hotel": "Hotel",
+
+    "clearAll": "Clear all",
+    "showPlaces": "Show 1000+ places",
+      "reset": "Reset",
+  "continue": "Continue"
+  },
+  
+  "amenitiesTitle": "Amenities",
+  "Amenities": {
+    "wifi": "Wifi",
+    "kitchen": "Kitchen",
+    "washing_machine": "Washing Machine",
+    "parking": "Parking",
+    "tv": "TV",
+    "air_conditioning": "Air Conditioning",
+    "iron": "Iron",
+    "hair_dryer": "Hair Dryer"
+  },
+    "choose_or_search_destination": "Choose or search your destination",
+      "search_for_destination": "Search for Destination",
+ 
+    "recent_search": "Recent search",
+    "all_destinations": "All Destinations",
+
+  "destinations": {
+    "riyadh": "Riyadh - Apartments & Villas",
+    "jeddah": "Jeddah - Apartments & Villas",
+    "alula": "AlUla",
+    "alhafuf_alahsa": "Alhafuf and alahsa",
+    "al_khobar": "Al Khobar",
+    "dammam": "Dammam"
+  },
+    "recent_subtitle": "{{day}} {{date}} ({{nights}} night)",
+    "choose_property_type":"Choose property type",
+      "riyadh_villas_apartments":"Riyadh · Villas & Appartments",
+      "property_types": {
+    "all": "All",
+    "villas_apartments": "Villas & Apartments",
+    "chalets_resorts": "Chalets & Resorts",
+    "farms": "Farms",
+    "camps": "Camps"
+  },
+  "form": {
+    "fullName": "Full Name",
+    "enter_name": "Enter your name",
+    
+    "email": "Email",
+    "enter_email": "Enter your email",
+    
+    "phone_number": "Phone number",
+    "enter_phone": "Mobile number",
+    
+    "country": "Country",
+    "select_country": "Select your country",
+    
+    "password": "Password",
+    "enter_password": "Enter password",
+    
+    "confirm_password": "Confirm Password",
+    "enter_confirm_password": "Confirm password"
+  },
+   "Signup": "Sign up",
+    "create_account": "Create an account",
+    "get_started": "Let's get started now",
+    "otp": {
+    "title": "OTP Verification",
+    "message": "A verification code was sent to",
+    "resend_info_1": "If you haven't received the verification code yet,",
+    "resend_info_2": "click the button below to resend the code:",
+    "resend_btn": "Resend OTP",
+    "continue_btn": "Continue",
+    "resend_available": "You can resend the code now"
+  },
+  "All":"All Otp Filed Required"
+
+
+
+
+
+}
