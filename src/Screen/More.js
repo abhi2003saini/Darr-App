@@ -390,19 +390,191 @@
 //     color: '#000',
 //   },
 // })
-import { View, Text } from 'react-native'
-import React from 'react'
-import Footer from './Footer'
+// import { View, Text } from 'react-native'
+// import React from 'react'
 
-const Inbox = () => {
-  return (
-    <>
-    <View style={{flex:1,justifyContent:'center',alignItems:'center'}}>
-      <Text>More</Text>
+// const Inbox = () => {
+//   return (
+//     <>
+//     <View style={{flex:1,justifyContent:'center',alignItems:'center'}}>
+//       <Text>More</Text>
+//     </View>
+//     </>
+//   )
+// }
+
+// export default Inbox
+
+import React from 'react';
+import {
+  View,
+  Text,
+  StyleSheet,
+  ScrollView,
+  Image,
+  TouchableOpacity,
+  Dimensions,
+} from 'react-native';
+const { width } = Dimensions.get('window');
+
+const SettingsItem = ({ imageSource, label }) => (
+  <TouchableOpacity style={styles.listItem}>
+    <View style={styles.iconTextContainer}>
+      <Image source={imageSource} style={styles.itemIcon} />
+      <Text style={styles.label}>{label}</Text>
     </View>
-    <Footer/>
-    </>
-  )
-}
+  </TouchableOpacity>
+);
 
-export default Inbox
+const More = () => {
+  return (
+    <View style={styles.container}>
+      <ScrollView 
+        contentContainerStyle={{ paddingBottom: 80 }} 
+        showsVerticalScrollIndicator={false}
+      >
+        <View style={styles.headerWrapper}>
+          <View style={styles.wavyBackground} />
+          <View style={styles.profilePictureContainer}>
+            <Image
+              source={require('../assets/images/people.png')}
+              style={styles.profilePicture}
+            />
+          </View>
+        </View>
+
+        {/* --- Settings Section --- */}
+        <View style={styles.section}>
+          <Text style={styles.sectionTitle}>Settings</Text>
+
+          <SettingsItem
+            imageSource={require('../assets/images/Profile.png')}
+            label="Profile"
+          />
+          <SettingsItem
+            imageSource={require('../assets/images/Wallet.png')}
+            label="Wallet log"
+          />
+          <SettingsItem
+            imageSource={require('../assets/images/likehand.png')}
+            label="Rate us"
+          />
+          <SettingsItem
+            imageSource={require('../assets/images/Notifications.png')}
+            label="Notifications"
+          />
+          <SettingsItem
+            imageSource={require('../assets/images/PaymentMethod.png')}
+            label="Payment methods"
+          />
+        </View>
+
+        {/* --- Support Section --- */}
+        <View style={styles.section}>
+          <Text style={styles.sectionTitle}>Support</Text>
+
+          <SettingsItem
+            imageSource={require('../assets/images/message.png')}
+            label="Contact us"
+          />
+          <SettingsItem
+            imageSource={require('../assets/images/PaymentMethod.png')}
+            label="Invite friends"
+          />
+          <SettingsItem
+            imageSource={require('../assets/images/30.png')}
+            label="FAQ"
+          />
+          <SettingsItem
+            imageSource={require('../assets/images/31.png')}
+            label="Change language"
+          />
+          <SettingsItem
+            imageSource={require('../assets/images/32.png')}
+            label="About us"
+          />
+        </View>
+          <View style={styles.section}>
+          <Text style={styles.sectionTitle}>Legal</Text>
+
+          <SettingsItem
+            imageSource={require('../assets/images/message.png')}
+            label="Terms of use"
+          />
+          <SettingsItem
+            imageSource={require('../assets/images/PaymentMethod.png')}
+            label="Privacy policy"
+          />
+          <SettingsItem
+            imageSource={require('../assets/images/30.png')}
+            label="Log out"
+          />
+       
+        </View>
+      </ScrollView>
+    </View>
+  );
+};
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#fff',
+  },
+  headerWrapper: {
+    width: width,
+    alignItems: 'center',
+    marginBottom: 20, // gives spacing after header
+  },
+  wavyBackground: {
+    width: width,
+    height: 251,
+    backgroundColor: '#ff4500',
+    borderBottomLeftRadius: 40,
+    borderBottomRightRadius: 40,
+  },
+  profilePictureContainer: {
+    position: 'absolute',
+    top: 80,
+    alignItems: 'center',
+  },
+  profilePicture: {
+    width: 100,
+    height: 100,
+    borderRadius: 50,
+    borderWidth: 3,
+    borderColor: '#fff',
+  },
+  section: {
+    paddingHorizontal: 20,
+    marginTop: 10,
+  },
+  sectionTitle: {
+    fontSize: 22,
+    fontWeight: 'bold',
+    marginBottom: 10,
+    color: '#000',
+  },
+  listItem: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    paddingVertical: 15,
+  },
+  iconTextContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  itemIcon: {
+    width: 24,
+    height: 24,
+    resizeMode: 'contain',
+  },
+  label: {
+    marginLeft: 15,
+    fontSize: 16,
+    color: '#000',
+  },
+});
+
+export default More;

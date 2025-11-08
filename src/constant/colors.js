@@ -24,7 +24,9 @@ export default {
  tintColo: '#322E28',
  colo: '#525758',
  colr: '#333',
- cl:'#aba9a9ff'
+ cl:'#aba9a9ff',
+ lightgray:'#e2e2e2ff',
+ bordercolor:'#929191ff'
 
 
 };

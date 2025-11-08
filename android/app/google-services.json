@@ -1,20 +1,20 @@
 {
   "project_info": {
-    "project_number": "497596130047",
-    "project_id": "darr-58e1b",
-    "storage_bucket": "darr-58e1b.firebasestorage.app"
+    "project_number": "428042808943",
+    "project_id": "darr-29523",
+    "storage_bucket": "darr-29523.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:497596130047:android:ad31e2e2b4875be5f422ca",
+        "mobilesdk_app_id": "1:428042808943:android:7d00dfd3416d796d3ce79a",
         "android_client_info": {
           "package_name": "com.dar"
         }
       },
       "oauth_client": [
         {
-          "client_id": "497596130047-l5cfvsmlrae9gk0kdhr161dfqnch2sgc.apps.googleusercontent.com",
+          "client_id": "428042808943-0puvfa548ebjufkdfriksd2hg85nlujo.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
             "package_name": "com.dar",
@@ -22,20 +22,20 @@
           }
         },
         {
-          "client_id": "497596130047-uccbc6qb7mf597kudu0ecv9137m4fvom.apps.googleusercontent.com",
+          "client_id": "428042808943-if91sq91aumn3e42524gkrr8rg849810.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyAQSH3ReARSURmjUAdZMnhJNc8-jIZQs3E"
+          "current_key": "AIzaSyAnnxkv8XWW3KvY3mQzmuW3BM1NjNxZSuE"
         }
       ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "497596130047-uccbc6qb7mf597kudu0ecv9137m4fvom.apps.googleusercontent.com",
+              "client_id": "428042808943-if91sq91aumn3e42524gkrr8rg849810.apps.googleusercontent.com",
               "client_type": 3
             }
           ]

@@ -64,7 +64,7 @@ hh: require('../../assets/images/hh.png'),
     message:require('../../assets/images/message.png'),
         more:require('../../assets/images/more.png'),
     redsearch:require('../../assets/images/redsearch.png'),
-        redmessage:require('../../assets/images/redmessage.png'),
+          redmessage:require('../../assets/images/redmessage.png'),
                 red:require('../../assets/images/red.png'),
                 Footer:require('../../assets/images/Footer.png'),
          pools:require('../../assets/images/pools.png'),
@@ -75,6 +75,8 @@ hh: require('../../assets/images/hh.png'),
               intro1:require('../../assets/images/intro1.png'),
              intro2:require('../../assets/images/intro2.png'),
              intro3:require('../../assets/images/intro3.png'),
+             bluemen:require('../../assets/images/bluemen.png'),
+
 
 
 

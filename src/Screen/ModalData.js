@@ -17,7 +17,6 @@ import { useTranslation } from 'react-i18next';
 const ModalData = ({ visible, onClose, onDestinationSelect }) => {
   const [selectedDest, setSelectedDest] = useState(null);
   const { t } = useTranslation();
-
   const modalData = [
     { type: 'title', text: 'recent_search' },
     { type: 'recent', title: 'destinations.riyadh', subtitle: 'recent_subtitle' },

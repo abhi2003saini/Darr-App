@@ -108,8 +108,11 @@ android {
 }
 
 dependencies {
-    implementation("com.facebook.react:react-android")
-
+   implementation platform('com.google.firebase:firebase-bom:33.16.0')
+implementation 'com.google.firebase:firebase-auth'
+implementation 'com.google.firebase:firebase-analytics'
+implementation "com.google.android.gms:play-services-auth:20.7.0"
+implementation 'com.facebook.android:facebook-android-sdk:[8,9)'
     if (hermesEnabled.toBoolean()) {
         implementation("com.facebook.react:hermes-android")
     } else {
@@ -117,3 +120,4 @@ dependencies {
     }
 }
 apply from: file("../../node_modules/react-native-vector-icons/fonts.gradle")
+

@@ -34,14 +34,14 @@ const Filter = ({ onClose }) => {
     WashingMachine: false,
   });
   const amenities = [
-  "Amenities.wifi",
-  "Amenities.kitchen",
-  "Amenities.washing_machine",
-  "Amenities.parking",
-  "Amenities.tv",
-  "Amenities.air_conditioning",
-  "Amenities.iron",
-  "Amenities.hair_dryer"
+  "wifi",
+  "kitchen",
+  "washing_machine",
+  "parking",
+  "tv",
+  "air_conditioning",
+  "iron",
+  "hair_dryer"
 ];
 const {t} = useTranslation();
 
@@ -240,9 +240,9 @@ const {t} = useTranslation();
         style={styles.amenityRow}
       >
         <View>
-          <Text style={styles.amenityText}>
-            {t(amenity)} 
-          </Text>
+        <Text style={styles.amenityText}>
+  {t(`amenities.${amenity}`)}
+</Text>
         </View>
         <View
           style={[

@@ -1,4 +1,3 @@
-// Card.js
 import React, { useState } from 'react';
 import {
   View,
@@ -9,21 +8,24 @@ import {
   StyleSheet,
   Dimensions,
 } from 'react-native';
+import { useNavigation } from '@react-navigation/native';
 import images from '../constant/Image/images';
 import { useTranslation } from 'react-i18next';
-const { width } = Dimensions.get('window');
-import CustomText from "../Component/Hoc/CustomText.js"
+import CustomText from "../Component/Hoc/CustomText.js";
 import fonts from '../constant/fonts/fonts.js';
 import colors from '../constant/colors';
+
+const { width } = Dimensions.get('window');
 
 const Card = ({
   card,
   cardIndex,
   activeIndexes,
-  handleScrollEnd,
+  handleScrollEnd,  // Now destructured from props (passed by HOC)
   CARD_WIDTH,
   liked,
 }) => {
+  const navigation = useNavigation();
   const [heartStates, setHeartStates] = useState(
     Array(card.images.length).fill(false)
   );
@@ -34,7 +36,7 @@ const Card = ({
     setHeartStates(newStates);
   };
 
-  const {t} = useTranslation();
+  const { t } = useTranslation();
 
   const renderCarouselItem = ({ item, index }) => (
     <View>
@@ -42,11 +44,7 @@ const Card = ({
       <View style={styles.heartWrapper}>
         <TouchableOpacity onPress={() => toggleHeartForImage(index)}>
           <Image
-            source={
-              heartStates[index]
-                ? images.redlove
-                : images.heart
-            }
+            source={heartStates[index] ? images.redlove : images.heart}
             style={styles.heartIcon}
             resizeMode="cover"
           />
@@ -54,6 +52,8 @@ const Card = ({
       </View>
     </View>
   );
+
+  // Removed the local handleScrollEnd function (it was mutating props incorrectly)
 
   return (
     <View style={styles.card}>
@@ -65,7 +65,7 @@ const Card = ({
           horizontal
           pagingEnabled
           showsHorizontalScrollIndicator={false}
-          onMomentumScrollEnd={(e) => handleScrollEnd(e, cardIndex)}
+          onMomentumScrollEnd={(e) => handleScrollEnd(e, cardIndex)}  // Now uses the prop from HOC
           decelerationRate="normal"
         />
         <View
@@ -79,16 +79,9 @@ const Card = ({
             marginLeft: 10,
           }}
         >
-         <CustomText
-  fontWeight={500}
-  textAlign={"center"}
-  fontSize={13}
-  top={4}
-  color={colors.white}
->
-  {t("cards.1.discount")}
-</CustomText>
-
+          <CustomText fontWeight={500} textAlign={"center"} fontSize={13} top={4} color={colors.white}>
+            {t("cards.1.discount")}
+          </CustomText>
         </View>
         <View style={styles.indicatorContainer}>
           {card.images.map((_, dotIndex) => (
@@ -121,19 +114,14 @@ const Card = ({
       </View>
 
       <View style={{ left: 20, top: 15 }}>
-        <CustomText
-            fontSize= {18}
-            fontFamily= {fonts.semiBold}
-          
-        >
+        <CustomText fontSize={18} fontFamily={fonts.semiBold}>
           {t("cards.1.title")}
         </CustomText>
-        <CustomText
-           fontSize= {16} bottom= {2} fontFamily={fonts.regular} 
-        >
+        <CustomText fontSize={16} bottom={2} fontFamily={fonts.regular}>
           {t("cards.1.subtitle")}
         </CustomText>
       </View>
+
       <FlatList
         data={card.badges}
         keyExtractor={(_, index) => index.toString()}
@@ -147,6 +135,7 @@ const Card = ({
           </View>
         )}
       />
+
       <View
         style={{
           flexDirection: 'row',
@@ -157,34 +146,34 @@ const Card = ({
         }}
       >
         <CustomText
-  fontSize={18}
-  fontFamily={fonts.regular} 
-  color={colors.optionTextColor}
-  fontWeight={700}
-  style={{ textDecorationLine: 'line-through' }}
->
-  {t("cards.1.footer.oldPrice")}
-</CustomText>
-       <CustomText
-  fontSize={18}
-  fontFamily={fonts.medium} 
-  color={colors.optionTextColor}
-  style={{ top: 2, left: 5 }}
->
-  {t("cards.1.footer.newPrice")}
-  <CustomText
-    fontSize={18}
-    fontFamily={fonts.medium}
-    color={colors.cl}
-  >
-    /Night
-  </CustomText>
-</CustomText>
+          fontSize={18}
+          fontFamily={fonts.regular}
+          color={colors.optionTextColor}
+          fontWeight={700}
+          style={{ textDecorationLine: 'line-through' }}
+        >
+          {t("cards.1.footer.oldPrice")}
+        </CustomText>
+        <CustomText
+          fontSize={18}
+          fontFamily={fonts.medium}
+          color={colors.optionTextColor}
+          style={{ top: 2, left: 5 }}
+        >
+          {t("cards.1.footer.newPrice")}
+          <CustomText
+            fontSize={18}
+            fontFamily={fonts.medium}
+            color={colors.cl}
+          >
+            /Night
+          </CustomText>
+        </CustomText>
       </View>
     </View>
   );
 };
-export default Card;
+
 const styles = StyleSheet.create({
   card: {
     backgroundColor: 'rgba(255, 255, 255, 1)',
@@ -262,3 +251,4 @@ const styles = StyleSheet.create({
     marginRight: 10,
   },
 });
+export default Card;

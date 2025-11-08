@@ -6,18 +6,21 @@ import {
   Text,
   TouchableOpacity,
   StatusBar,
+  StyleSheet,
 } from 'react-native';
 import React, { useRef, useState } from 'react';
-import AsyncStorage from '@react-native-async-storage/async-storage';
+import { useNavigation } from '@react-navigation/native';
 import colors from '../constant/colors';
 import { intro } from '../constant/Arr';
 import fonts from '../constant/fonts/fonts';
-import { useNavigation } from '@react-navigation/native';
-const { width, height } = Dimensions.get('window');
+import AsyncStorage from '@react-native-async-storage/async-storage';
+const { width } = Dimensions.get('window');
+
 const IntroScreen = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const flatListRef = useRef(null);
   const navigation = useNavigation();
+
   const renderItem = ({ item }) => {
     return (
       <View style={{ width }}>
@@ -104,98 +107,149 @@ const IntroScreen = () => {
 
   const handleGetStarted = async () => {
     try {
-      await AsyncStorage.setItem('hasSeenIntro', 'true'); 
-      navigation.replace('ChooseLanguage'); 
-      console.log('Intro completed, navigating to ChooseLanguage');
+      await AsyncStorage.setItem('hasSeenIntro', 'true');
+      console.log('Intro completed');
+      navigation.replace('ChooseLanguage');
     } catch (error) {
-      console.error('Error setting intro flag:', error);
-      navigation.replace('ChooseLanguage'); 
+      console.log('Error saving intro flag:', error);
+    }
+  };
+
+  const handleSkip = async () => {
+    try {
+      await AsyncStorage.setItem('hasSeenIntro', 'true');
+      console.log('Intro skipped');
+      navigation.replace('ChooseLanguage');
+    } catch (error) {
+      console.log('Error skipping intro:', error);
     }
   };
 
   return (
-    <View style={{ flex: 1, backgroundColor: colors.white }}>
-      <StatusBar
-        translucent={true}
-        backgroundColor="transparent"
-        barStyle="dark-content"
-      />{' '}
-      <FlatList
-        data={intro}
-        keyExtractor={item => item.id.toString()}
-        renderItem={renderItem}
-        horizontal
-        pagingEnabled
-        showsHorizontalScrollIndicator={false}
-        onScroll={handleScroll}
-        scrollEventThrottle={16}
-        ref={flatListRef}
-      />
-      <View
-        style={{
-          position: 'absolute',
-          bottom: 30,
-          width: '100%',
-          flexDirection: 'row',
-          justifyContent: 'space-between',
-          alignItems: 'center',
-          paddingHorizontal: 20,
-        }}
-      >
-        <View style={{ flexDirection: 'row' }}>
-          {intro.map((_, index) => (
-            <View
-              key={index}
-              style={{
-                height: 3.9,
-                width: 25,
-                borderRadius: 4,
-                marginHorizontal: 4,
-                backgroundColor:
-                  currentIndex === index ? colors.primary : '#ccc',
-              }}
-            />
-          ))}
-        </View>
+    <>
+      <StatusBar hidden={true} />
+      <View style={{ flex: 1, backgroundColor: colors.white }}>
+        {/* Skip Button (Top Right Corner) */}
+        <TouchableOpacity
+          onPress={handleSkip}
+          style={{
+            position: 'absolute',
+            top: 20,
+            right: 20,
+            zIndex: 10,
+            paddingHorizontal: 15,
+            paddingVertical: 8,
+            borderRadius: 20,
+          }}
+        >
+          <Text
+            style={{
+              color: colors.black,
+              fontFamily: fonts.medium,
+              fontSize: 18,
+            }}
+          >
+            Skip
+          </Text>
+        </TouchableOpacity>
 
-        {currentIndex === intro.length - 1 ? (
-          <TouchableOpacity
-            onPress={handleGetStarted}
-            style={{
-              backgroundColor: colors.primary,
-              paddingHorizontal: 20,
-              paddingVertical: 10,
-              borderRadius: 20,
-            }}
-          >
-            <Text
-              style={{ color: 'white', fontFamily: fonts.medium, fontSize: 16 }}
+        <FlatList
+          data={intro}
+          keyExtractor={item => item.id.toString()}
+          renderItem={renderItem}
+          horizontal
+          pagingEnabled
+          showsHorizontalScrollIndicator={false}
+          onScroll={handleScroll}
+          ref={flatListRef}
+        />
+
+        <View
+          style={{
+            position: 'absolute',
+            bottom: 30,
+            width: '100%',
+            flexDirection: 'row',
+            justifyContent: 'space-between',
+            alignItems: 'center',
+            paddingHorizontal: 20,
+          }}
+        >
+          <View style={{ flexDirection: 'row' }}>
+            {intro.map((_, index) => (
+              <View
+                key={index}
+                style={{
+                  height: 3.9,
+                  width: 25,
+                  borderRadius: 4,
+                  marginHorizontal: 4,
+                  backgroundColor:
+                    currentIndex === index ? colors.primary : '#ccc',
+                }}
+              />
+            ))}
+          </View>
+          {currentIndex === intro.length - 1 ? (
+            <TouchableOpacity
+              onPress={handleGetStarted}
+              style={{
+                backgroundColor: colors.primary,
+                paddingHorizontal: 20,
+                paddingVertical: 10,
+                borderRadius: 20,
+                bottom: 5,
+              }}
             >
-              Get Started
-            </Text>
-          </TouchableOpacity>
-        ) : (
-          <TouchableOpacity
-            onPress={handleNext}
-            style={{
-              backgroundColor: colors.primary,
-              paddingHorizontal: 20,
-              paddingVertical: 10,
-              borderRadius: 20,
-            }}
-          >
-            <Text
-              style={{ color: 'white', fontFamily: fonts.medium, fontSize: 16 }}
+              <Text
+                style={{
+                  color: 'white',
+                  fontFamily: fonts.medium,
+                  fontSize: 16,
+                  textAlign: 'center',
+                }}
+              >
+                Get Started
+              </Text>
+            </TouchableOpacity>
+          ) : (
+            <TouchableOpacity
+              onPress={handleNext}
+              style={{
+                backgroundColor: colors.primary,
+                paddingHorizontal: 20,
+                paddingVertical: 10,
+                borderRadius: 20,
+                width: 110,
+                height: 42,
+                bottom: 8,
+              }}
             >
-              Next
-            </Text>
-          </TouchableOpacity>
-        )}
+              <Text
+                style={{
+                  color: 'white',
+                  fontFamily: fonts.medium,
+                  fontSize: 18,
+                  textAlign: 'center',
+                }}
+              >
+                Next
+              </Text>
+            </TouchableOpacity>
+          )}
+        </View>
       </View>
-    </View>
+    </>
   );
 };
 
 export default IntroScreen;
 
-
+const styles = StyleSheet.create({
+  LinearGradient: {
+    flex: 1,
+    paddingLeft: 15,
+    paddingRight: 15,
+    borderRadius: 5,
+  },
+});

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
+
 const WithCarousel = (WrappedComponent, CARD_WIDTH) => {
-  // console.log('Wrapped c',WrappedComponent)
   return function CarouselWrapper(props) {
     const [activeIndexes, setActiveIndexes] = useState(
       Array(props.data.length).fill(0)
@@ -10,9 +10,12 @@ const WithCarousel = (WrappedComponent, CARD_WIDTH) => {
     );
 
     const handleScrollEnd = (e, cardIndex) => {
-      console.log('adflka',cardIndex)
+      if (!e || !e.nativeEvent) return;
+      
       const offsetX = e.nativeEvent.contentOffset.x;
-      const index = Math.round(offsetX / CARD_WIDTH);
+      const itemWidth = e.nativeEvent.layoutMeasurement.width;  // More reliable than CARD_WIDTH
+      const index = Math.round(offsetX / itemWidth);  // Changed to Math.round for better accuracy
+
       setActiveIndexes((prev) => {
         const copy = [...prev];
         copy[cardIndex] = index;
@@ -34,7 +37,7 @@ const WithCarousel = (WrappedComponent, CARD_WIDTH) => {
         activeIndexes={activeIndexes}
         likedStates={likedStates}
         toggleHeart={toggleHeart}
-        handleScrollEnd={handleScrollEnd}
+        handleScrollEnd={handleScrollEnd}  // Passed to WrappedComponent
       />
     );
   };

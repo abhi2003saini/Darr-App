@@ -89,7 +89,6 @@ export default function GuestModal({
       <View style={styles.sheet}>
         <View style={styles.handle} />
 
-        {/* Header */}
         <View style={styles.header}>
           <TouchableOpacity onPress={onClose} style={styles.backButton}>
             <Text style={styles.backIcon}>‹</Text>
@@ -97,7 +96,6 @@ export default function GuestModal({
           <Text style={styles.headerTitle}>Number of guests</Text>
         </View>
 
-        {/* Sub-info */}
         <View style={styles.subInfo}>
           <Text style={styles.subInfoText}>Riyadh · Villas & Appartments</Text>
           <Text style={styles.subInfoText}>From 07 - 08 July (1 night)</Text>
@@ -108,7 +106,6 @@ export default function GuestModal({
 
         <View style={styles.sep} />
 
-        {/* Rows */}
         <View style={styles.rowsContainer}>
           <GuestRow
             title="Adults"
@@ -126,14 +123,12 @@ export default function GuestModal({
             onInc={() => change('children', +1)}
           />
 
-          {/* Infants row with dashed connector and X */}
           <View style={[styles.row, styles.infantRow]}>
             <View style={styles.rowLabel}>
               <Text style={styles.rowTitle}>Infants</Text>
               <Text style={styles.rowSubtitle}>Under 2</Text>
             </View>
 
-            {/* Decorative dashed connector */}
             <View style={styles.dashedWrapper} pointerEvents="none">
               <View style={styles.dashedLine} />
               <View style={styles.dashedX}>
@@ -148,7 +143,6 @@ export default function GuestModal({
             </View>
           </View>
 
-          {/* Pets row */}
           <GuestRow
             title="Pets"
             subtitle="Bringing a service animal?"
@@ -156,7 +150,7 @@ export default function GuestModal({
             onDec={() => change('pets', -1)}
             onInc={() => change('pets', +1)}
             disabled={!petsAllowed}
-          />
+          />    
         </View>
 
         <Text style={styles.hintText}>

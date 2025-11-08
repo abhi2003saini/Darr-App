@@ -1,4 +1,3 @@
-// NumberOfGuestsModal.js
 import React, { useState, useEffect } from "react";
 import {
   View,
@@ -37,7 +36,6 @@ const CounterRow = ({
       >
         <Text style={styles.sign}>−</Text>
       </TouchableOpacity>
-
       <Text style={styles.count}>{value}</Text>
 
       <TouchableOpacity

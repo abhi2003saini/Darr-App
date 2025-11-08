@@ -9,8 +9,7 @@ import colors from '../constant/colors';
 import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
-const SearchModal = ({ placeholder = 'Where to?',              
-  onApply = () => Alert.alert('Applied!'),}) => {
+const SearchModal = ({}) => {
       const [isModalVisible, setIsModalVisible] = useState(false);
   const [modalVisible, setModalVisible] = useState(false);
   const [showReservationModal, setShowReservationModal] = useState(false);

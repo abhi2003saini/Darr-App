@@ -6,18 +6,15 @@ import {
   FlatList,
   Dimensions,
   ScrollView,
-  TextInput,
   TouchableOpacity,
   Animated,
   Easing,
-  Modal,
   Alert,
 } from 'react-native';
 
 import { useNavigation } from '@react-navigation/native';
 import React, { useRef, useEffect, useState } from 'react';
 import Carousel from '../Screen/Carousel';
-import Footer from '../Screen/Footer';
 const { width } = Dimensions.get('window');
 import images from '../constant/Image/images';
 import colors from '../constant/colors.js';
@@ -50,6 +47,8 @@ const TopCities = ({ onClose, dataList = data, cityList = seconddata }) => {
   const handleApplyFilters = () => {
     Alert.alert('Filters applied in TopCities!');
   };
+
+
   const cards = [
     {
       id: '1',
@@ -94,10 +93,6 @@ const TopCities = ({ onClose, dataList = data, cityList = seconddata }) => {
       footer: { oldPrice: '2800 ', newPrice: '3000 SAR/Night' },
     },
   ];
-
-
- 
-
   const spin = rotateAnim.interpolate({
     inputRange: [0, 1],
     outputRange: ['0deg', '360deg'],
@@ -224,10 +219,8 @@ const TopCities = ({ onClose, dataList = data, cityList = seconddata }) => {
             contentContainerStyle={{ paddingHorizontal: 20, marginTop: 20 }}
             pagingEnabled={false}
             snapToInterval={width - 48 + 10}
-            decelerationRate={'fast'}
           />
           <SearchModal placeholder="Where to?" onApply={handleApplyFilters} />
-
           <View
             style={{
               flexDirection: 'row',
@@ -331,7 +324,7 @@ const TopCities = ({ onClose, dataList = data, cityList = seconddata }) => {
                   color= {colors.white}
              
               >
-                {t("earn_extra_income")}
+                {t("earn")}
               </CustomText>
             </View>
             <View
@@ -397,7 +390,6 @@ const TopCities = ({ onClose, dataList = data, cityList = seconddata }) => {
             </View>
           </View>
         </ScrollView>
-        <Footer />
       </View>
     </View>
   );
